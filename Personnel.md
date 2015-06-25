@@ -1,12 +1,8 @@
 ### Current
 
 **April Steed**  
-Project Management, UX Design  
+Project Management, Product Strategy, UX Design  
 [april-steed.com](www.april-steed.com)  
-
-**Jason Lally**  
-Product Development, Advising  
-github: [jasonlally](https://github.com/jasonlally)  
 
 **Deborah Sherwin**  
 UI Design  
@@ -54,6 +50,10 @@ github: [francisli](https://github.com/francisli)
 **Hy Carrel**  
 Data Engineer  
 github: [hcarrinski](https://github.com/hcarrinski)
+
+**Jason Lally**  
+Product Development, Advising  
+github: [jasonlally](https://github.com/jasonlally)  
 
 **Jesse Aldridge**  
 Data Engineer  
