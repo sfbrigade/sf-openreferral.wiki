@@ -17,10 +17,6 @@ Developer
 github: [graysonwright](https://github.com/graysonwright/graysonwright.com)  
 [graysonwright.com](http://graysonwright.com/)
 
-**Matt Pope**  
-Data Geek  
-github: [kaypro4](https://github.com/kaypro4)
-
 ### Past
 
 **Adam Fishman**  
@@ -62,6 +58,10 @@ github: [hcarrinski](https://github.com/hcarrinski)
 **Jesse Aldridge**  
 Data Engineer  
 github: [jessealdridge](https://github.com/jessealdridge)
+
+**Matt Pope**  
+Data Geek  
+github: [kaypro4](https://github.com/kaypro4)
 
 **Sameer Siruguri**  
 Engineering Support  
