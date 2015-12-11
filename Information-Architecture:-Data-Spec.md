@@ -1,2 +1,2 @@
-Download our Spec: [SF Specific Spec Version.docx](https://github.com/sfbrigade/sf-openreferral/files/59891/SF.Specific.Spec.Version.docx)
+Download: [SF Specific Spec Version.docx](https://github.com/sfbrigade/sf-openreferral/files/59891/SF.Specific.Spec.Version.docx)
 ![SF Open Referral Data Spec v1.0](https://cloud.githubusercontent.com/assets/10539766/11703117/30d5d17a-9e91-11e5-9f8e-988b3ca9b78f.jpg)
