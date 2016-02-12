@@ -8,11 +8,6 @@ Project Management, Product Strategy, UX Design
 UI Design  
 twitter: [@debsherwin](https://twitter.com/DebSherwin)
 
-**Grayson Wright**  
-Developer  
-github: [graysonwright](https://github.com/graysonwright/graysonwright.com)  
-[graysonwright.com](http://graysonwright.com/)
-
 ### Past
 
 **Adam Fishman**  
@@ -46,6 +41,11 @@ github: [ecotg](https://github.com/ecotg)
 **Francis Li**  
 Backend Engineer  
 github: [francisli](https://github.com/francisli)
+
+**Grayson Wright**  
+Developer  
+github: [graysonwright](https://github.com/graysonwright/graysonwright.com)  
+[graysonwright.com](http://graysonwright.com/)
 
 **Hy Carrel**  
 Data Engineer  
